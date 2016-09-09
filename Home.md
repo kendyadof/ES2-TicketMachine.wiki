@@ -11,7 +11,9 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 | Cliente | Usuário da máquina de vender bilhetes.         |
 
 **1.2 Diagrama dos casos de uso**
+
 ![UseCaseDiagram](http://i.imgur.com/MBeb7kk.jpg)
+
 **1.3 Especificação dos casos de uso**
 
 **1.3.1	CSU01 – Inserir dinheiro**
@@ -110,19 +112,31 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 **1.4 Protótipos**
 
 **1.4.1 Tela Principal**
+
 ![MainScreen](http://i.imgur.com/CgGg8Cm.jpg)
+
 **2 Projeto Orientado a Objetos**
 
 **2.1 Diagrama de Classes Principal**
+
 ![MainClassesDiagram](http://i.imgur.com/D83NyEw.jpg)
+
 **2.2 Diagrama de Classes de interação**
+
 ![InterationClassesDiagram](http://i.imgur.com/AWQmTIJ.jpg)
+
 **2.3 Diagrama de Seqüência – Inserir dinheiro**
+
 ![SequenceDiagramInserirDinheiro](http://i.imgur.com/qvrQABf.jpg)
+
 **2.4 Diagrama de Seqüência – Solicitar bilhete**
+
 ![SequenceDiagramSolicitarBilhete](http://i.imgur.com/5ROgXTh.jpg)
+
 **2.5 Diagrama de Seqüência – Solicitar troco**
+
 ![SequenceDiagramSolicitarTroco]( http://i.imgur.com/j5mrt89.jpg)
+
 **3 Referências**
 
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
